@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Analytics Practice Quiz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- ============ HOME SCREEN ============ -->
+  <section id="home-screen" class="screen active">
+    <div class="card home-card">
+      <span class="kicker">DATA_ANALYTICS // PRACTICE_SET</span>
+      <h1 class="home-title">Data Analytics<br>Practice Quiz</h1>
+      <p class="home-subtitle">Practice with 50 review questions</p>
+      <p class="home-description">Each practice session contains 10 randomly selected questions, shuffled every attempt.</p>
+
+      <div class="suite-preview" aria-hidden="true">
+        <span class="suite-dot"></span>
+        <span class="suite-dot"></span>
+        <span class="suite-dot"></span>
+        <span class="suite-dot"></span>
+        <span class="suite-dot"></span>
+        <span class="suite-dot"></span>
+        <span class="suite-dot"></span>
+        <span class="suite-dot"></span>
+        <span class="suite-dot"></span>
+        <span class="suite-dot"></span>
+      </div>
+
+      <button id="start-btn" class="btn btn-primary">Start Practice</button>
+    </div>
+  </section>
+
+  <!-- ============ QUIZ SCREEN ============ -->
+  <section id="quiz-screen" class="screen">
+    <div class="card quiz-card">
+
+      <div class="quiz-utility-bar">
+        <button id="quiz-restart-btn" class="btn-utility" type="button" title="Get a new random set of questions">
+          <span class="utility-icon">&#8635;</span> New Set
+        </button>
+        <button id="quiz-home-btn" class="btn-utility" type="button" title="Exit to the home screen">
+          <span class="utility-icon">&#8962;</span> Home
+        </button>
+      </div>
+
+      <div class="quiz-header">
+        <span id="question-counter" class="question-counter">Question 1 of 10</span>
+        <div class="progress-track" role="progressbar" aria-label="Quiz progress">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <h2 id="question-text" class="question-text"></h2>
+
+      <ul id="choices-list" class="choices-list"></ul>
+
+      <div class="quiz-nav">
+        <button id="prev-btn" class="btn btn-ghost" type="button">Previous</button>
+        <button id="next-btn" class="btn btn-primary" type="button" disabled>Next</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ RESULTS SCREEN ============ -->
+  <section id="results-screen" class="screen">
+    <div class="card results-card">
+      <span class="kicker">RUN_COMPLETE</span>
+      <h1 class="results-title">Results</h1>
+
+      <div class="score-block">
+        <span id="score-value" class="score-value">0 / 10</span>
+        <span id="score-percent" class="score-percent">0%</span>
+      </div>
+
+      <p id="performance-message" class="performance-message">—</p>
+
+      <div class="results-actions">
+        <button id="review-btn" class="btn btn-ghost" type="button">Review Answers</button>
+        <button id="retake-btn" class="btn btn-primary" type="button">Practice Again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEW SCREEN ============ -->
+  <section id="review-screen" class="screen">
+    <div class="card review-card-wrap">
+      <div class="review-header">
+        <span class="kicker">REVIEW_LOG</span>
+        <h1 class="review-title">Review Answers</h1>
+      </div>
+
+      <div id="review-list" class="review-list"></div>
+
+      <button id="home-btn" class="btn btn-primary" type="button">Return Home</button>
+    </div>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
